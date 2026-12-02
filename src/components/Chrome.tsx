@@ -18,7 +18,7 @@ export function Logo() {
     <a className="logo" href={routes.home} aria-label={`${site.name} home`}>
       <img src="/images/icon.png" alt="" width={36} height={36} />
       <span>
-        Me<span className="logo-amp">&amp;</span>u
+        Closerly
       </span>
     </a>
   );

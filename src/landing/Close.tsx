@@ -86,7 +86,7 @@ export function Pricing() {
 
 const FAQ: { q: string; a: ReactNode }[] = [
   {
-    q: 'Is Me&u free?',
+    q: 'Is Closerly free?',
     a: (
       <>
         Yes. Every core feature is free, with small ads. Premium ({site.premium.price}/{site.premium.period}) removes
@@ -97,7 +97,7 @@ const FAQ: { q: string; a: ReactNode }[] = [
   },
   {
     q: 'Does my partner need the app too?',
-    a: 'Yes. Me&u is built for two phones. One of you creates a hub and shares a six-letter code, and the other joins with it. It works across iPhone and Android.',
+    a: 'Yes. Closerly is built for two phones. One of you creates a hub and shares a six-letter code, and the other joins with it. It works across iPhone and Android.',
   },
   {
     q: 'Can my partner read my coach conversations or to-dos?',
@@ -118,8 +118,8 @@ const FAQ: { q: string; a: ReactNode }[] = [
     ),
   },
   {
-    q: 'Who can use Me&u?',
-    a: `Me&u is for adults. You need to be at least ${site.minimumAge} to create an account.`,
+    q: 'Who can use Closerly?',
+    a: `Closerly is for adults. You need to be at least ${site.minimumAge} to create an account.`,
   },
   {
     q: 'What do you do with my data?',

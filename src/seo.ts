@@ -41,7 +41,7 @@ export const pages: PageSeo[] = [
     path: routes.privacy,
     title: `Privacy policy · ${site.name}`,
     description:
-      'What Me&u collects, why, who it is shared with, what your partner can see, and the choices you have over ads and your data.',
+      'What Closerly collects, why, who it is shared with, what your partner can see, and the choices you have over ads and your data.',
     index: true,
     breadcrumb: 'Privacy policy',
     priority: 0.5,
@@ -52,7 +52,7 @@ export const pages: PageSeo[] = [
     path: routes.terms,
     title: `Terms of service · ${site.name}`,
     description:
-      'The terms for using Me&u: your hub and your partner, your content, the AI coach, ads, Premium subscriptions and more.',
+      'The terms for using Closerly: your hub and your partner, your content, the AI coach, ads, Premium subscriptions and more.',
     index: true,
     breadcrumb: 'Terms of service',
     priority: 0.4,
@@ -63,7 +63,7 @@ export const pages: PageSeo[] = [
     path: routes.support,
     title: `Help & support · ${site.name}`,
     description:
-      'Help with pairing, notifications, the coach, Premium and your account — and how to reach a real person on the Me&u team.',
+      'Help with pairing, notifications, the coach, Premium and your account — and how to reach a real person on the Closerly team.',
     index: true,
     breadcrumb: 'Support',
     priority: 0.6,
@@ -74,7 +74,7 @@ export const pages: PageSeo[] = [
     path: routes.childSafety,
     title: `Child safety standards · ${site.name}`,
     description:
-      'Me&u’s standards against child sexual abuse and exploitation (CSAE): what is prohibited, how the app is built to prevent it, and how to report a concern.',
+      'Closerly’s standards against child sexual abuse and exploitation (CSAE): what is prohibited, how the app is built to prevent it, and how to report a concern.',
     index: true,
     breadcrumb: 'Child safety standards',
     priority: 0.4,
@@ -85,7 +85,7 @@ export const pages: PageSeo[] = [
     path: routes.deleteAccount,
     title: `Delete your account · ${site.name}`,
     description:
-      'How to delete your Me&u account and data, from the app or by email — what is removed, what is kept, and for how long.',
+      'How to delete your Closerly account and data, from the app or by email — what is removed, what is kept, and for how long.',
     index: true,
     breadcrumb: 'Delete your account',
     priority: 0.3,
@@ -103,9 +103,9 @@ export const pages: PageSeo[] = [
 export const seo = {
   locale: 'en_US',
   language: 'en',
-  ogImage: { path: '/og-image.png', width: 1200, height: 630, alt: 'Me&u — You check in. They check in. The streak grows.' },
+  ogImage: { path: '/og-image.png', width: 1200, height: 630, alt: 'Closerly — You check in. They check in. The streak grows.' },
   /** Matches `--bg` in each theme, so the browser chrome blends with the page. */
   themeColor: { light: '#FBF8FA', dark: '#161119' },
   appDescription:
-    'Me&u is a shared space for couples: daily mood and battery check-ins, a streak you build together, games that settle small decisions, a wiki of the details that matter, and a private AI coach.',
+    'Closerly is a shared space for couples: daily mood and battery check-ins, a streak you build together, games that settle small decisions, a wiki of the details that matter, and a private AI coach.',
 };

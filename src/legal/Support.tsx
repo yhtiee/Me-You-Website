@@ -12,7 +12,7 @@ const TOPICS: { icon: IconName; title: string; items: { q: string; a: string }[]
         a: 'Codes are six characters, work once, and expire if they aren’t used. Check for mix-ups like O and 0 (codes never use O, I, 0 or 1). If it still fails, email us and we’ll sort it out.',
       },
       {
-        q: 'Can we use Me&u on an iPhone and an Android phone?',
+        q: 'Can we use Closerly on an iPhone and an Android phone?',
         a: 'Yes. Hubs work across both.',
       },
     ],
@@ -23,7 +23,7 @@ const TOPICS: { icon: IconName; title: string; items: { q: string; a: string }[]
     items: [
       {
         q: 'I’m not getting notifications',
-        a: 'Make sure notifications are allowed for Me&u in your phone’s settings, and that the type you want is switched on in the app’s notification settings. Signing out and back in registers your device again.',
+        a: 'Make sure notifications are allowed for Closerly in your phone’s settings, and that the type you want is switched on in the app’s notification settings. Signing out and back in registers your device again.',
       },
       {
         q: 'My partner’s updates are slow to appear',

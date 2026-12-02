@@ -17,7 +17,7 @@ const sections: LegalSection[] = [
   },
   {
     id: 'eligibility',
-    title: 'Who can use Me&u',
+    title: 'Who can use Closerly',
     body: (
       <ul>
         <li>You must be at least {site.minimumAge} years old.</li>

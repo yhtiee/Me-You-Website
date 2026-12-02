@@ -10,7 +10,7 @@ export default function NotFound() {
         <h1 className="title1">This page wandered off.</h1>
         <p className="lead">It isn’t here, but the two of you still are.</p>
         <a className="btn btn-primary" href={routes.home}>
-          Back to Me&amp;u
+          Back to Closerly
         </a>
       </main>
       <Footer />

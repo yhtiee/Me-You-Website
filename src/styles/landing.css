@@ -48,9 +48,6 @@
   border-radius: 10px;
   box-shadow: var(--s1);
 }
-.logo-amp {
-  color: var(--rose);
-}
 
 .nav-links {
   display: none;

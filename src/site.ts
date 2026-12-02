@@ -10,10 +10,10 @@
  * App Store and Play reviewers both read these pages.
  */
 export const site = {
-  name: 'Me&u',
+  name: 'Closerly',
   tagline: 'Two people, one place.',
   /** The app's title on its store listing. Store reviewers match policy pages against it. */
-  storeName: 'Me&u: Couples Check-in & Play',
+  storeName: 'Closerly: Couples Check-in',
 
   /** Canonical origin, no trailing slash. Must match the store listings' developer website. */
   url: 'https://www.meandyou.tech',

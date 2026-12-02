@@ -47,7 +47,7 @@ export function TwoWays() {
               className={mode === 'without' ? 'on' : ''}
               onClick={() => setMode('without')}
             >
-              Without Me&amp;u
+              Without Closerly
             </button>
             <button
               type="button"
@@ -56,14 +56,14 @@ export function TwoWays() {
               className={mode === 'with' ? 'on' : ''}
               onClick={() => setMode('with')}
             >
-              With Me&amp;u
+              With Closerly
             </button>
           </div>
         </div>
 
         <div className="phone-col reveal" style={delay(100)}>
           <PhoneFrame
-            label={mode === 'with' ? 'The evening with Me&u' : 'The evening without Me&u'}
+            label={mode === 'with' ? 'The evening with Closerly' : 'The evening without Closerly'}
             muted={mode === 'without'}
             hint={
               mode === 'with' ? (
@@ -690,7 +690,7 @@ export function PrivacySplit() {
           <span className="overline">Built for exactly two</span>
           <h2 className="title1">Shared where it helps. Private where it matters.</h2>
           <p className="lead">
-            Generic planners assume a team. Family apps assume five people. {'Me&u'} assumes two, and knows that some
+            Generic planners assume a team. Family apps assume five people. Closerly assumes two, and knows that some
             things belong to just one of you.
           </p>
           <ul className="promises">
@@ -783,7 +783,7 @@ export function Pillars() {
     <section className="section pillars-section">
       <div className="container">
         <div className="section-head center reveal">
-          <span className="overline">Why Me&amp;u</span>
+          <span className="overline">Why Closerly</span>
           <h2 className="title1">Small habits, done together.</h2>
         </div>
         <ul className="pillars">

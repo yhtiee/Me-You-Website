@@ -1,6 +1,6 @@
-# Me&u website
+# Closerly website
 
-The landing page and policy pages for the Me&u app: a React and Vite multi-page site with no backend.
+The landing page and policy pages for the Closerly app: a React and Vite multi-page site with no backend.
 
 | Route | Purpose |
 |---|---|

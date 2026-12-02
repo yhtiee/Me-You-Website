@@ -1,4 +1,4 @@
-# app-ads.txt for Me&u
+# app-ads.txt for Closerly
 #
 # Replace pub-0000000000000000 with your AdMob publisher ID
 # (AdMob -> Settings -> Account information -> Publisher ID), then delete this comment.

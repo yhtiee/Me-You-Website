@@ -17,7 +17,7 @@ export function PhoneFrame({
 }: {
   label: string;
   hint?: ReactNode;
-  /** Sunken screen background — the "without Me&u" evening. */
+  /** Sunken screen background — the "without Closerly" evening. */
   muted?: boolean;
   className?: string;
   children: ReactNode;

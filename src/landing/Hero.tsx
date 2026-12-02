@@ -29,7 +29,7 @@ function PhoneHome() {
 
   return (
     <PhoneFrame
-      label="Interactive preview of the Me&u home screen"
+      label="Interactive preview of the Closerly home screen"
       hint={
         picked ? (
           <>

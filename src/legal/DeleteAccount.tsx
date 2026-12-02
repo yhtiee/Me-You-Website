@@ -45,7 +45,7 @@ export default function DeleteAccount() {
   return (
     <LegalLayout
       eyebrow={`${site.name} · Account deletion`}
-      title="Delete your Me&u account"
+      title="Delete your Closerly account"
       intro={
         <p>
           You can ask us to delete your {site.name} account and its data at any time, without reinstalling the app.
